@@ -1,0 +1,1 @@
+ALTER TABLE public.strategies DROP COLUMN IF EXISTS divisao_recuperacao;

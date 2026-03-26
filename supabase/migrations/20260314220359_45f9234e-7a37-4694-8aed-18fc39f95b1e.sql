@@ -1,0 +1,1 @@
+ALTER TABLE public.trading_sessions ADD COLUMN IF NOT EXISTS parcela_atual integer DEFAULT 0;

@@ -1,0 +1,2 @@
+ALTER TABLE public.trading_sessions ADD COLUMN IF NOT EXISTS current_contract_id text DEFAULT NULL;
+ALTER TABLE public.trading_sessions ADD COLUMN IF NOT EXISTS contract_buy_at timestamptz DEFAULT NULL;

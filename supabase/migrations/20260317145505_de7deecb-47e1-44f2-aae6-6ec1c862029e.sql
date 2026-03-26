@@ -1,0 +1,1 @@
+UPDATE trading_sessions SET status = 'stopped', ended_at = now() WHERE id = 'd5466ecb-d71d-4032-b9ad-64b80f20aee8' AND status = 'running';

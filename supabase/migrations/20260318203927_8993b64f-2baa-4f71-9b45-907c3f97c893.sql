@@ -1,0 +1,1 @@
+ALTER TABLE public.engine_logs ADD COLUMN IF NOT EXISTS event_index integer DEFAULT NULL;

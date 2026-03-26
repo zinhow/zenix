@@ -1,0 +1,7 @@
+project_id = "imfoyglbcqgglordfqpi"
+
+[functions.session-command]
+verify_jwt = false
+
+[functions.engine-test-start]
+verify_jwt = false

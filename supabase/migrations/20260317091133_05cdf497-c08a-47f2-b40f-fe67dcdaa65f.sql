@@ -1,0 +1,1 @@
+ALTER TABLE public.strategies ADD COLUMN IF NOT EXISTS percentual_lucro_recuperacao numeric DEFAULT 0;

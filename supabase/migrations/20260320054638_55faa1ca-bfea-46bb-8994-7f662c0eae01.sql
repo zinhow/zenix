@@ -1,0 +1,1 @@
+ALTER TABLE public.trade_history ADD COLUMN stake_source text DEFAULT 'base';
